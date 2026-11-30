@@ -4,7 +4,7 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "api_url": "https://artificialanalysis.ai/api/v2/language/models/free",
         "version": "5",
-        "last_updated": "2026-11-29",
+        "last_updated": "2026-11-30",
         "description": "Independent model intelligence, cost, and performance comparison"
     },
     "leaderboard": [
@@ -13,9 +13,9 @@
             "provider": "Anthropic",
             "intelligence_index": 64.8,
             "cost_per_task_usd": 26.5386,
-            "output_speed_tokens_per_second": 91.34,
-            "latency_first_chunk_seconds": 229.86,
-            "total_response_seconds": 235.33,
+            "output_speed_tokens_per_second": 92.53,
+            "latency_first_chunk_seconds": 172.06,
+            "total_response_seconds": 177.46,
             "rank": 1
         },
         {
@@ -23,9 +23,9 @@
             "provider": "OpenAI",
             "intelligence_index": 62.2,
             "cost_per_task_usd": 3.9979,
-            "output_speed_tokens_per_second": 57.14,
-            "latency_first_chunk_seconds": 343.26,
-            "total_response_seconds": 352.01,
+            "output_speed_tokens_per_second": 51.72,
+            "latency_first_chunk_seconds": 309.03,
+            "total_response_seconds": 318.7,
             "rank": 2
         },
         {
@@ -33,9 +33,9 @@
             "provider": "Anthropic",
             "intelligence_index": 62.2,
             "cost_per_task_usd": 14.8286,
-            "output_speed_tokens_per_second": 86.41,
-            "latency_first_chunk_seconds": 97.72,
-            "total_response_seconds": 103.51,
+            "output_speed_tokens_per_second": 82.06,
+            "latency_first_chunk_seconds": 97.26,
+            "total_response_seconds": 103.36,
             "rank": 3
         },
         {
@@ -44,8 +44,8 @@
             "intelligence_index": 61.9,
             "cost_per_task_usd": 9.0784,
             "output_speed_tokens_per_second": 80.83,
-            "latency_first_chunk_seconds": 33.89,
-            "total_response_seconds": 40.07,
+            "latency_first_chunk_seconds": 25.25,
+            "total_response_seconds": 31.44,
             "rank": 4
         },
         {
@@ -53,9 +53,9 @@
             "provider": "OpenAI",
             "intelligence_index": 61.8,
             "cost_per_task_usd": 2.5211,
-            "output_speed_tokens_per_second": 38.04,
+            "output_speed_tokens_per_second": 37.69,
             "latency_first_chunk_seconds": 121.72,
-            "total_response_seconds": 134.86,
+            "total_response_seconds": 134.99,
             "rank": 5
         },
         {
@@ -64,8 +64,8 @@
             "intelligence_index": 61.5,
             "cost_per_task_usd": 6.4448,
             "output_speed_tokens_per_second": 125.95,
-            "latency_first_chunk_seconds": 113.2,
-            "total_response_seconds": 117.17,
+            "latency_first_chunk_seconds": 112.13,
+            "total_response_seconds": 116.1,
             "rank": 6
         },
         {
@@ -73,9 +73,9 @@
             "provider": "OpenAI",
             "intelligence_index": 60.3,
             "cost_per_task_usd": 2.0739,
-            "output_speed_tokens_per_second": 37.79,
-            "latency_first_chunk_seconds": 42.14,
-            "total_response_seconds": 55.37,
+            "output_speed_tokens_per_second": 36.57,
+            "latency_first_chunk_seconds": 25.46,
+            "total_response_seconds": 39.13,
             "rank": 7
         },
         {
@@ -83,9 +83,9 @@
             "provider": "Google",
             "intelligence_index": 60.1,
             "cost_per_task_usd": 7.7555,
-            "output_speed_tokens_per_second": 77.5,
-            "latency_first_chunk_seconds": 130.71,
-            "total_response_seconds": 137.16,
+            "output_speed_tokens_per_second": 76.27,
+            "latency_first_chunk_seconds": 131.95,
+            "total_response_seconds": 138.5,
             "rank": 8
         },
         {
@@ -93,9 +93,9 @@
             "provider": "Google",
             "intelligence_index": 59.8,
             "cost_per_task_usd": 3.7427,
-            "output_speed_tokens_per_second": 116.78,
-            "latency_first_chunk_seconds": 37.95,
-            "total_response_seconds": 42.23,
+            "output_speed_tokens_per_second": 112.89,
+            "latency_first_chunk_seconds": 39.43,
+            "total_response_seconds": 43.86,
             "rank": 9
         },
         {
@@ -103,9 +103,9 @@
             "provider": "Anthropic",
             "intelligence_index": 59.1,
             "cost_per_task_usd": 10.0364,
-            "output_speed_tokens_per_second": 97.5,
-            "latency_first_chunk_seconds": 612.53,
-            "total_response_seconds": 617.66,
+            "output_speed_tokens_per_second": 96.21,
+            "latency_first_chunk_seconds": 609.69,
+            "total_response_seconds": 614.88,
             "rank": 10
         },
         {
@@ -113,9 +113,9 @@
             "provider": "Google",
             "intelligence_index": 58.4,
             "cost_per_task_usd": 6.5858,
-            "output_speed_tokens_per_second": 71.93,
-            "latency_first_chunk_seconds": 37.93,
-            "total_response_seconds": 44.88,
+            "output_speed_tokens_per_second": 71.66,
+            "latency_first_chunk_seconds": 30.25,
+            "total_response_seconds": 37.23,
             "rank": 11
         },
         {
@@ -123,9 +123,9 @@
             "provider": "Anthropic",
             "intelligence_index": 57.5,
             "cost_per_task_usd": 6.0472,
-            "output_speed_tokens_per_second": 81.94,
-            "latency_first_chunk_seconds": 130.86,
-            "total_response_seconds": 136.96,
+            "output_speed_tokens_per_second": 82.72,
+            "latency_first_chunk_seconds": 116.58,
+            "total_response_seconds": 122.63,
             "rank": 12
         },
         {
@@ -133,9 +133,9 @@
             "provider": "OpenAI",
             "intelligence_index": 57.3,
             "cost_per_task_usd": 1.0144,
-            "output_speed_tokens_per_second": 83.01,
-            "latency_first_chunk_seconds": 223.22,
-            "total_response_seconds": 229.25,
+            "output_speed_tokens_per_second": 85.86,
+            "latency_first_chunk_seconds": 198.93,
+            "total_response_seconds": 204.75,
             "rank": 13
         },
         {
@@ -143,9 +143,9 @@
             "provider": "OpenAI",
             "intelligence_index": 57,
             "cost_per_task_usd": 1.6177,
-            "output_speed_tokens_per_second": 35.62,
-            "latency_first_chunk_seconds": 3.16,
-            "total_response_seconds": 17.2,
+            "output_speed_tokens_per_second": 34.45,
+            "latency_first_chunk_seconds": 2.92,
+            "total_response_seconds": 17.44,
             "rank": 14
         },
         {
@@ -153,9 +153,9 @@
             "provider": "OpenAI",
             "intelligence_index": 56.9,
             "cost_per_task_usd": 6.2447,
-            "output_speed_tokens_per_second": 67.09,
-            "latency_first_chunk_seconds": 347.61,
-            "total_response_seconds": 355.06,
+            "output_speed_tokens_per_second": 73.52,
+            "latency_first_chunk_seconds": 331.43,
+            "total_response_seconds": 338.23,
             "rank": 15
         },
         {
@@ -163,9 +163,9 @@
             "provider": "Anthropic",
             "intelligence_index": 56.3,
             "cost_per_task_usd": 3.8026,
-            "output_speed_tokens_per_second": 77.58,
-            "latency_first_chunk_seconds": 14.6,
-            "total_response_seconds": 21.05,
+            "output_speed_tokens_per_second": 76.61,
+            "latency_first_chunk_seconds": 10.01,
+            "total_response_seconds": 16.53,
             "rank": 16
         },
         {
@@ -173,9 +173,9 @@
             "provider": "OpenAI",
             "intelligence_index": 55.6,
             "cost_per_task_usd": 0.648,
-            "output_speed_tokens_per_second": 76.35,
-            "latency_first_chunk_seconds": 83.05,
-            "total_response_seconds": 89.6,
+            "output_speed_tokens_per_second": 75.12,
+            "latency_first_chunk_seconds": 69.09,
+            "total_response_seconds": 75.74,
             "rank": 17
         },
         {
@@ -183,9 +183,9 @@
             "provider": "OpenAI",
             "intelligence_index": 55.4,
             "cost_per_task_usd": 3.6589,
-            "output_speed_tokens_per_second": 67.08,
-            "latency_first_chunk_seconds": 196.15,
-            "total_response_seconds": 203.6,
+            "output_speed_tokens_per_second": 56.03,
+            "latency_first_chunk_seconds": 185.78,
+            "total_response_seconds": 194.7,
             "rank": 18
         },
         {
@@ -193,9 +193,9 @@
             "provider": "Google",
             "intelligence_index": 54.9,
             "cost_per_task_usd": 1.9046,
-            "output_speed_tokens_per_second": 116.72,
-            "latency_first_chunk_seconds": 28.81,
-            "total_response_seconds": 33.09,
+            "output_speed_tokens_per_second": 114.81,
+            "latency_first_chunk_seconds": 30.35,
+            "total_response_seconds": 34.71,
             "rank": 19
         },
         {
@@ -203,9 +203,9 @@
             "provider": "OpenAI",
             "intelligence_index": 54.9,
             "cost_per_task_usd": 3.2386,
-            "output_speed_tokens_per_second": 60.7,
-            "latency_first_chunk_seconds": 92.28,
-            "total_response_seconds": 100.52,
+            "output_speed_tokens_per_second": 61.17,
+            "latency_first_chunk_seconds": 85.36,
+            "total_response_seconds": 93.53,
             "rank": 20
         }
     ]
