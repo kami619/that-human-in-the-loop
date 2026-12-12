@@ -4,7 +4,7 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "api_url": "https://artificialanalysis.ai/api/v2/language/models/free",
         "version": "5",
-        "last_updated": "2026-12-11",
+        "last_updated": "2026-12-12",
         "description": "Independent model intelligence, cost, and performance comparison"
     },
     "leaderboard": [
@@ -19,6 +19,36 @@
             "rank": 1
         },
         {
+            "model": "GPT-6.3 Astra (Max)",
+            "provider": "OpenAI",
+            "intelligence_index": 64,
+            "cost_per_task_usd": 6.13,
+            "output_speed_tokens_per_second": null,
+            "latency_first_chunk_seconds": null,
+            "total_response_seconds": null,
+            "rank": 2
+        },
+        {
+            "model": "GPT-6.3 Astra (Persistent)",
+            "provider": "OpenAI",
+            "intelligence_index": 63,
+            "cost_per_task_usd": 18.53,
+            "output_speed_tokens_per_second": null,
+            "latency_first_chunk_seconds": null,
+            "total_response_seconds": null,
+            "rank": 3
+        },
+        {
+            "model": "GPT-6.3 Astra (Xhigh)",
+            "provider": "OpenAI",
+            "intelligence_index": 62,
+            "cost_per_task_usd": 2.74,
+            "output_speed_tokens_per_second": null,
+            "latency_first_chunk_seconds": null,
+            "total_response_seconds": null,
+            "rank": 4
+        },
+        {
             "model": "GPT-6.2 Astra (Xhigh)",
             "provider": "OpenAI",
             "intelligence_index": 62,
@@ -26,7 +56,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 2
+            "rank": 5
         },
         {
             "model": "GPT-6.2 Astra (Max)",
@@ -36,7 +66,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 3
+            "rank": 6
         },
         {
             "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
@@ -46,7 +76,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 4
+            "rank": 7
         },
         {
             "model": "Gemini 4 Neon (Xhigh)",
@@ -56,7 +86,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 5
+            "rank": 8
         },
         {
             "model": "Claude Fable 5.2 (High, Default Fallback)",
@@ -66,7 +96,17 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 6
+            "rank": 9
+        },
+        {
+            "model": "GPT-6.3 Astra (High)",
+            "provider": "OpenAI",
+            "intelligence_index": 61,
+            "cost_per_task_usd": 1.95,
+            "output_speed_tokens_per_second": null,
+            "latency_first_chunk_seconds": null,
+            "total_response_seconds": null,
+            "rank": 10
         },
         {
             "model": "Gemini 4 Carbon (High)",
@@ -76,7 +116,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 7
+            "rank": 11
         },
         {
             "model": "Gemini 4 Neon (High)",
@@ -86,7 +126,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 8
+            "rank": 12
         },
         {
             "model": "GPT-6.2 Astra (High)",
@@ -96,7 +136,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 9
+            "rank": 13
         },
         {
             "model": "Claude Opus 5.5 (Max, Default Fallback)",
@@ -106,7 +146,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 10
+            "rank": 14
         },
         {
             "model": "Gemini 4 Carbon (Medium)",
@@ -116,7 +156,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 11
+            "rank": 15
         },
         {
             "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
@@ -126,17 +166,27 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 12
+            "rank": 16
         },
         {
             "model": "GPT-6 Astra (Max)",
             "provider": "OpenAI",
             "intelligence_index": 57,
-            "cost_per_task_usd": 6.24,
+            "cost_per_task_usd": 7.09,
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 13
+            "rank": 17
+        },
+        {
+            "model": "GPT-6.3 Astra (Medium)",
+            "provider": "OpenAI",
+            "intelligence_index": 57,
+            "cost_per_task_usd": 1.01,
+            "output_speed_tokens_per_second": null,
+            "latency_first_chunk_seconds": null,
+            "total_response_seconds": null,
+            "rank": 18
         },
         {
             "model": "GPT-6.2 Astra (Medium)",
@@ -146,63 +196,13 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 14
+            "rank": 19
         },
         {
             "model": "GPT-6.2 Sol (Max)",
             "provider": "OpenAI",
             "intelligence_index": 57,
             "cost_per_task_usd": 1.01,
-            "output_speed_tokens_per_second": null,
-            "latency_first_chunk_seconds": null,
-            "total_response_seconds": null,
-            "rank": 15
-        },
-        {
-            "model": "Claude Fable 5.2 (Medium, Default Fallback)",
-            "provider": "Anthropic",
-            "intelligence_index": 56,
-            "cost_per_task_usd": 3.8,
-            "output_speed_tokens_per_second": null,
-            "latency_first_chunk_seconds": null,
-            "total_response_seconds": null,
-            "rank": 16
-        },
-        {
-            "model": "GPT-6.2 Sol (Xhigh)",
-            "provider": "OpenAI",
-            "intelligence_index": 56,
-            "cost_per_task_usd": 0.65,
-            "output_speed_tokens_per_second": null,
-            "latency_first_chunk_seconds": null,
-            "total_response_seconds": null,
-            "rank": 17
-        },
-        {
-            "model": "GPT-6 Astra (Xhigh)",
-            "provider": "OpenAI",
-            "intelligence_index": 55,
-            "cost_per_task_usd": 3.66,
-            "output_speed_tokens_per_second": null,
-            "latency_first_chunk_seconds": null,
-            "total_response_seconds": null,
-            "rank": 18
-        },
-        {
-            "model": "Gemini 4 Neon (Medium)",
-            "provider": "Google",
-            "intelligence_index": 55,
-            "cost_per_task_usd": 1.9,
-            "output_speed_tokens_per_second": null,
-            "latency_first_chunk_seconds": null,
-            "total_response_seconds": null,
-            "rank": 19
-        },
-        {
-            "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-            "provider": "Anthropic",
-            "intelligence_index": 55,
-            "cost_per_task_usd": 10.02,
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
