@@ -2,7 +2,7 @@
 
 ## Static dashboard
 
-- **Content-Security-Policy** meta tags are set on `index.html`, `dashboard.html`, `ipl-trades.html`, and `solar-system.html`.
+- **Content-Security-Policy** meta tags are set on `index.html`, `dashboard.html`, `ipl-trades.html`, `solar-system.html`, and `family-tree/index.html` (`family-tree/` uses strict `default-src 'self'; script-src 'self'` with zero external requests and browser-only IndexedDB storage).
 - Third-party scripts (TradingView, Tailwind CDN, Three.js) are allow-listed in CSP. **Do not** add `crossorigin` on the Tailwind CDN script (it fails CORS and breaks styling). Tailwind CDN has no stable SRI pin; prefer vendoring CSS if you need stricter supply-chain control.
 - `security-utils.js` provides `sanitizeHttpsUrl()` and `safeGradientTint()` for the IPL trade terminal.
 
