@@ -4,7 +4,7 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "api_url": "https://artificialanalysis.ai/api/v2/language/models/free",
         "version": "5.1",
-        "last_updated": "2026-12-18",
+        "last_updated": "2026-12-19",
         "description": "Independent model intelligence, cost, and performance comparison"
     },
     "leaderboard": [
@@ -109,6 +109,16 @@
             "rank": 10
         },
         {
+            "model": "Gemini Helium (Xhigh)",
+            "provider": "Google",
+            "intelligence_index": 55,
+            "cost_per_task_usd": 3.8,
+            "output_speed_tokens_per_second": null,
+            "latency_first_chunk_seconds": null,
+            "total_response_seconds": null,
+            "rank": 11
+        },
+        {
             "model": "Claude Fable 5.2 (Medium, Default Fallback)",
             "provider": "Anthropic",
             "intelligence_index": 54,
@@ -116,7 +126,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 11
+            "rank": 12
         },
         {
             "model": "GPT-6.3 Astra (Medium)",
@@ -126,7 +136,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 12
+            "rank": 13
         },
         {
             "model": "GPT-6.2 Sol (Max)",
@@ -136,7 +146,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 13
+            "rank": 14
         },
         {
             "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
@@ -146,7 +156,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 14
+            "rank": 15
         },
         {
             "model": "Gemini 4 Carbon (Medium)",
@@ -156,7 +166,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 15
+            "rank": 16
         },
         {
             "model": "GPT-6.2 Sol (Xhigh)",
@@ -166,7 +176,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 16
+            "rank": 17
         },
         {
             "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
@@ -176,7 +186,7 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 17
+            "rank": 18
         },
         {
             "model": "Gemini 4 Neon (Medium)",
@@ -186,23 +196,13 @@
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
-            "rank": 18
+            "rank": 19
         },
         {
             "model": "GPT-6.2 Sol (High)",
             "provider": "OpenAI",
             "intelligence_index": 51,
             "cost_per_task_usd": 0.65,
-            "output_speed_tokens_per_second": null,
-            "latency_first_chunk_seconds": null,
-            "total_response_seconds": null,
-            "rank": 19
-        },
-        {
-            "model": "Claude Fable 5.2 (Low, Default Fallback)",
-            "provider": "Anthropic",
-            "intelligence_index": 51,
-            "cost_per_task_usd": 3.74,
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
