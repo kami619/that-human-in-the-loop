@@ -4,7 +4,7 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "api_url": "https://artificialanalysis.ai/api/v2/language/models/free",
         "version": "5.1",
-        "last_updated": "2026-12-26",
+        "last_updated": "2026-12-27",
         "description": "Independent model intelligence, cost, and performance comparison"
     },
     "leaderboard": [
@@ -112,7 +112,7 @@
             "model": "Gemini 4 Neon (Xhigh)",
             "provider": "Google",
             "intelligence_index": 59,
-            "cost_per_task_usd": 7.54,
+            "cost_per_task_usd": 10.81,
             "output_speed_tokens_per_second": null,
             "latency_first_chunk_seconds": null,
             "total_response_seconds": null,
