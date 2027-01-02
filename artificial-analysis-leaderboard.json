@@ -4,7 +4,7 @@
         "url": "https://artificialanalysis.ai/leaderboards/models",
         "api_url": "https://artificialanalysis.ai/api/v2/language/models/free",
         "version": "5.1",
-        "last_updated": "2027-01-01",
+        "last_updated": "2027-01-02",
         "description": "Independent model intelligence, cost, and performance comparison"
     },
     "leaderboard": [
